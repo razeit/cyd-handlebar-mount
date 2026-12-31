@@ -1,10 +1,27 @@
-# ES3C35P display case and handlebar mount
+# CYD handlebar mount
 
-3D printed cases for the LCDwiki / Hosyond **ES3C35P** 3.5" ESP32-S3 touchscreen with a 3000 mAh battery inside. Made for DIY go-karts and electric minibikes. Use one on its own, or slide it into a mount that clamps to a handlebar.
+3D printed cases for LCDwiki / Hosyond ESP32 touchscreens ("cheap yellow displays", or CYD) from 2.8" to 4.0", with a 3000 mAh battery inside. Made for DIY go-karts and electric minibikes. Use one on its own, or slide it into a mount that clamps to a handlebar.
 
 ![Wireless version](wireless/images/views.png)
 
-## Pick a version
+## Find your board
+
+| Screen | Boards | Folder |
+|---|---|---|
+| 2.8" | E32R28T, E32N28T, ES3C28P, ES3N28P | [cyd-2.8](cyd-2.8/) |
+| 3.2" | E32R32P, E32N32P | [cyd-3.2](cyd-3.2/) |
+| 3.5" ESP32 | E32R35T, E32N35T | [cyd-3.5](cyd-3.5/) |
+| 3.5" ESP32-S3 | ES3C35P | [screwless](screwless/), [wireless](wireless/) or [screws](screws/) |
+| 4.0" | E32R40T, E32N40T, ES3C40P | [cyd-4.0](cyd-4.0/) |
+
+Boards starting with E32 have a regular ESP32, and ES3 an ESP32-S3. Other makers' yellow boards can have different sizes, so check yours against the maker's drawing first.
+
+The `cyd-` cases close and lock like the screwless version, and charge by USB-C. All of them and the screwless and wireless ES3C35P cases fit the same handlebar mount, so you can swap screens without unbolting it.
+
+![2.8 inch](cyd-2.8/images/views.png)
+![4.0 inch](cyd-4.0/images/views.png)
+
+## ES3C35P versions
 
 | | [Screws](screws/) | [Screwless](screwless/) | [Wireless](wireless/) |
 |---|---|---|---|
@@ -26,7 +43,7 @@ Each folder has its own README with the parts list, print settings, build steps 
 
 ## Fits
 
-- **Display:** LCDwiki ES3C35P only
+- **Display:** the boards listed above
 - **Battery:** 36 × 10 × 65 mm LiPo
 - **Handlebar:** 22.2 mm (7/8") or 28.6 mm (1-1/8"), with a straight, clear, horizontal piece 40 mm wide for the screws version or 60 mm for the others
 - **Material:** PETG or ASA, plus TPU 95A
