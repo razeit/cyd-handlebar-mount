@@ -6,17 +6,17 @@
 
 ## Find your board
 
-| Screen | Boards | Folder |
-|---|---|---|
-| 2.8" | E32R28T, E32N28T, ES3C28P, ES3N28P | [cyd-2.8](cyd-2.8/) |
-| 3.2" | E32R32P, E32N32P | [cyd-3.2](cyd-3.2/) |
-| 3.5" ESP32 | E32R35T, E32N35T | [cyd-3.5](cyd-3.5/) |
-| 3.5" ESP32-S3 | ES3C35P | [screwless](screwless/), [wireless](wireless/) or [screws](screws/) |
-| 4.0" | E32R40T, E32N40T, ES3C40P | [cyd-4.0](cyd-4.0/) |
+| Screen | Boards | USB-C case | Wireless case |
+|---|---|---|---|
+| 2.8" | E32R28T, E32N28T, ES3C28P, ES3N28P | [cyd-2.8](cyd-2.8/) | [cyd-2.8-wireless](cyd-2.8-wireless/) |
+| 3.2" | E32R32P, E32N32P | [cyd-3.2](cyd-3.2/) | [cyd-3.2-wireless](cyd-3.2-wireless/) |
+| 3.5" ESP32 | E32R35T, E32N35T | [cyd-3.5](cyd-3.5/) | [cyd-3.5-wireless](cyd-3.5-wireless/) |
+| 3.5" ESP32-S3 | ES3C35P | [screwless](screwless/) or [screws](screws/) | [wireless](wireless/) |
+| 4.0" | E32R40T, E32N40T, ES3C40P | [cyd-4.0](cyd-4.0/) | [cyd-4.0-wireless](cyd-4.0-wireless/) |
 
 Boards starting with E32 have a regular ESP32, and ES3 an ESP32-S3. Other makers' yellow boards can have different sizes, so check yours against the maker's drawing first.
 
-The `cyd-` cases close and lock like the screwless version, and charge by USB-C. All of them and the screwless and wireless ES3C35P cases fit the same handlebar mount, so you can swap screens without unbolting it.
+The `cyd-` cases close and lock like the screwless ES3C35P version. The wireless ones add MagSafe / Qi charging, need soldering at the battery, and are heavier, so they have less margin on the mount. Every case except `screws` fits the same handlebar mount, so you can swap screens without unbolting it.
 
 ![2.8 inch](cyd-2.8/images/views.png)
 ![4.0 inch](cyd-4.0/images/views.png)
