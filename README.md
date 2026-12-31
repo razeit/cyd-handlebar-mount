@@ -38,3 +38,9 @@ These are only the printed parts. You need your own software for the display.
 ## Before you use it
 
 These designs come from CAD and simulation. Strength figures are estimates, and none of the versions has been confirmed on a real build yet. Print one and test the fit before you print more. The case is not waterproof. Lithium batteries can catch fire if they are wired backwards, damaged or overheated, so check polarity with a meter and charge where you can see it. Check the mount before each ride. Use it at your own risk.
+
+## License
+
+Public domain, under [CC0 1.0](LICENSE). Print it, change it, sell it, no credit needed.
+
+**No warranty of any kind, express or implied.** Everything here is provided as is. That includes no warranty of merchantability, fitness for a particular purpose, or safety. You build and use it entirely at your own risk, and the author is not liable for any injury, fire, damage or loss that results.
